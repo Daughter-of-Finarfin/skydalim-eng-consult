@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif; /* Switching to Inter for a cleaner, unified look */
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Clean Minimalism Colors */
+  --color-surface: #ffffff;
+  --color-surface-dim: #f9f9f9;
+  --color-surface-bright: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #ffffff;
+  --color-surface-container-high: #f9f9f9;
+  --color-surface-container-highest: #f0f0f0;
+  
+  --color-on-surface: #1a1a1a;
+  --color-on-surface-variant: #555555;
+  
+  --color-primary: #1a1a1a;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1a1a1a;
+  --color-on-primary-container: #888888;
+  
+  --color-secondary: #888888;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #f5f5f5;
+  --color-on-secondary-container: #1a1a1a;
+  
+  --color-outline: #eeeeee;
+  --color-outline-variant: #f5f5f5;
+
+  /* Refined Spacing Scale */
+  --spacing-base: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 48px;
+  --spacing-xl: 80px;
+  --spacing-gutter: 32px;
+  --spacing-margin-mobile: 20px;
+  --spacing-margin-desktop: 80px;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .hero-title-minimal {
+    font-size: clamp(32px, 8vw, 72px);
+    line-height: 1.1;
+    font-weight: 300;
+    letter-spacing: -0.03em;
+  }
+  
+  .label-minimal {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    color: var(--color-secondary);
+  }
+
+  .report-grid {
+    background-image: linear-gradient(to right, #eeeeee 1px, transparent 1px), 
+                      linear-gradient(to bottom, #eeeeee 1px, transparent 1px);
+    background-size: 60px 60px;
+    background-position: center center;
+    opacity: 0.2;
+  }
+}
